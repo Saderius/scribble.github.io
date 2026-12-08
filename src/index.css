@@ -137,3 +137,8 @@
 .animation-delay-4000 {
   animation-delay: 4s;
 }
+
+/* Markdown inside policy cards: spacing and bullets (Tailwind preflight removes both). */
+.markdown-body p + p, .markdown-body p + ul, .markdown-body ul + p { margin-top: 0.75rem; }
+.markdown-body ul { list-style: disc; padding-left: 1.25rem; }
+.markdown-body li + li { margin-top: 0.5rem; }

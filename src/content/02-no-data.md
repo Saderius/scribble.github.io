@@ -1,10 +1,19 @@
 ---
 id: no-data
 icon: analytics
-title: Minimal Data Collection
+title: What We Collect
 color: text-red-500
 bg: bg-red-100/50
 order: 2
+wide: true
 ---
 
-Scribble is designed to respect your privacy. We do not collect personal data like your name, email, or account information, and **we never sell your data**. To ensure app stability and improve the user experience, we collect limited, anonymous diagnostic data including crash logs, approximate location, app interactions, and device identifiers. These identifiers are used by diagnostic and advertising SDKs (such as AdMob) for technical purposes like frequency capping and performance analysis. This data is handled securely by our service provider, Google, and collection remains optional via the app settings.
+Scribble has **no accounts** and **we never sell your data**. We don't collect your name or email, and we never receive your drawings.
+
+To keep the app stable and improve it, the phone and watch apps send limited diagnostic data to Google, our service provider:
+
+- **Google Analytics for Firebase:** how the app is used, for example which screens you open, whether a sketch was saved, whether syncing worked, and whether the upgrade screen was shown or a purchase was completed. This comes with an app installation ID, your device and app version, and an approximate location (country or city) that Google works out from your IP address.
+- **Firebase Crashlytics:** crash reports with technical details (device model, Android version, the error) and a random ID created on your device, so crashes from the same install can be grouped.
+- **Google AdMob** (phone app only): your device's advertising ID and similar device data, used to show ads, limit how often you see them and measure them. See *Ads & Payments*.
+
+None of this data includes your drawings.

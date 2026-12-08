@@ -16,6 +16,8 @@ interface SectionData {
   color: string;
   bg: string;
   order: number;
+  /** Long cards span both grid columns so short neighbours do not stretch into empty boxes. */
+  wide?: boolean;
   content: string;
 }
 
@@ -184,7 +186,7 @@ export default function App() {
             Your Privacy, Drawn Clearly
           </h2>
           <p className="text-lg text-m3-sys-light-outline max-w-2xl mx-auto">
-            Last updated: April 26, 2026
+            Last updated: December 8, 2026
           </p>
         </motion.header>
 
@@ -196,7 +198,7 @@ export default function App() {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: index * 0.1, ease: "easeOut" }}
-              className="glass-card rounded-[28px] p-6 sm:p-8 flex flex-col h-full"
+              className={`glass-card rounded-[28px] p-6 sm:p-8 flex flex-col h-full ${section.wide ? 'md:col-span-2' : ''}`}
             >
               <div className={`inline-flex items-center justify-center w-14 h-14 rounded-[20px] ${section.bg} mb-6`}>
                 <span className={`material-symbols-rounded icon-filled text-3xl ${section.color}`}>
